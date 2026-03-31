@@ -6,9 +6,9 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a0a0a 50%, #2a0a0a 100%);
     min-height: 100vh;
-    color: #333;
+    color: #ffffff;
 }
 
 .container {
@@ -23,13 +23,16 @@ body {
 .header {
     text-align: center;
     margin-bottom: 40px;
-    color: white;
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
 }
 
 .header-content i {
     font-size: 3rem;
     margin-bottom: 20px;
     opacity: 0.9;
+    color: #ff69b4;
+    text-shadow: 0 0 15px rgba(255, 105, 180, 0.8);
 }
 
 .header h1 {
@@ -52,44 +55,48 @@ body {
 }
 
 .input-section {
-    background: white;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a1a1a 100%);
+    border: 1px solid #ff69b4;
     border-radius: 20px;
     padding: 30px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-    transition: transform 0.3s ease;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3), 0 0 20px rgba(255, 105, 180, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .input-section:hover {
     transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(255, 105, 180, 0.4), 0 0 30px rgba(255, 105, 180, 0.2);
 }
 
 .input-container label {
     display: block;
     font-weight: 600;
     margin-bottom: 15px;
-    color: #555;
+    color: #ff69b4;
     font-size: 1.1rem;
 }
 
 .input-container textarea {
     width: 100%;
     padding: 15px;
-    border: 2px solid #e1e5e9;
+    background: #0a0a0a;
+    border: 2px solid #ff69b4;
     border-radius: 10px;
     font-size: 1rem;
+    color: #ffffff;
     resize: vertical;
-    transition: border-color 0.3s ease;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
     font-family: inherit;
 }
 
 .input-container textarea:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #ff1493;
+    box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.2);
 }
 
 .analyze-btn {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
     color: white;
     border: none;
     padding: 15px 30px;
@@ -102,11 +109,13 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
 }
 
 .analyze-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.5);
+    background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
 }
 
 .analyze-btn:active {
@@ -118,21 +127,23 @@ body {
 }
 
 .result-card {
-    background: white;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a1a1a 100%);
+    border: 1px solid #ff69b4;
     border-radius: 20px;
     padding: 30px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3), 0 0 20px rgba(255, 105, 180, 0.1);
     position: relative;
     overflow: hidden;
 }
 
 .result-card h2 {
-    color: #333;
+    color: #ff69b4;
     margin-bottom: 25px;
     font-size: 1.5rem;
     display: flex;
     align-items: center;
     gap: 10px;
+    text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
 }
 
 .sentiment-score {
@@ -141,7 +152,7 @@ body {
 
 .score-label {
     font-weight: 600;
-    color: #555;
+    color: #ff69b4;
     margin-bottom: 10px;
     font-size: 1.1rem;
 }
@@ -150,16 +161,17 @@ body {
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 15px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    text-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
 }
 
 .score-bar {
     width: 100%;
     height: 10px;
-    background: #e1e5e9;
+    background: #333333;
     border-radius: 5px;
     overflow: hidden;
     margin-bottom: 20px;
@@ -167,9 +179,10 @@ body {
 
 .score-fill {
     height: 100%;
-    background: linear-gradient(90deg, #ff6b6b 0%, #ffd93d 50%, #6bcf7f 100%);
+    background: linear-gradient(90deg, #ff1493 0%, #ff69b4 50%, #ffb6c1 100%);
     transition: width 0.5s ease;
     border-radius: 5px;
+    box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
 }
 
 .sentiment-details {
@@ -184,7 +197,7 @@ body {
 
 .detail-label {
     font-weight: 600;
-    color: #555;
+    color: #ff69b4;
     display: block;
     margin-bottom: 5px;
 }
@@ -192,7 +205,7 @@ body {
 .detail-value {
     font-size: 1.2rem;
     font-weight: 500;
-    color: #333;
+    color: #ffffff;
 }
 
 .sentiment-emoji {
@@ -208,25 +221,27 @@ body {
 }
 
 .history-header {
-    background: white;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a1a1a 100%);
+    border: 1px solid #ff69b4;
     border-radius: 20px 20px 0 0;
     padding: 20px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #e1e5e9;
+    border-bottom: 1px solid #ff69b4;
 }
 
 .history-header h2 {
-    color: #333;
+    color: #ff69b4;
     font-size: 1.3rem;
     display: flex;
     align-items: center;
     gap: 10px;
+    text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
 }
 
 .clear-btn {
-    background: #ff6b6b;
+    background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
     color: white;
     border: none;
     padding: 8px 15px;
@@ -237,15 +252,19 @@ body {
     display: flex;
     align-items: center;
     gap: 5px;
+    box-shadow: 0 3px 10px rgba(255, 105, 180, 0.3);
 }
 
 .clear-btn:hover {
-    background: #ff5252;
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
     transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.5);
 }
 
 .history-list {
-    background: white;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a1a1a 100%);
+    border: 1px solid #ff69b4;
+    border-top: none;
     border-radius: 0 0 20px 20px;
     padding: 20px;
     max-height: 300px;
@@ -254,7 +273,7 @@ body {
 
 .history-item {
     padding: 15px;
-    border-bottom: 1px solid #e1e5e9;
+    border-bottom: 1px solid #ff69b4;
     transition: background-color 0.3s ease;
 }
 
@@ -263,12 +282,12 @@ body {
 }
 
 .history-item:hover {
-    background-color: #f8f9fa;
+    background-color: rgba(255, 105, 180, 0.1);
 }
 
 .history-text {
     font-size: 0.95rem;
-    color: #555;
+    color: #ffffff;
     margin-bottom: 8px;
     line-height: 1.4;
 }
@@ -281,11 +300,11 @@ body {
 
 .history-score {
     font-weight: 600;
-    color: #667eea;
+    color: #ff69b4;
 }
 
 .history-classification {
-    color: #666;
+    color: #cccccc;
 }
 
 .footer {
@@ -337,7 +356,7 @@ body {
 .detailed-analysis {
     margin-top: 20px;
     padding-top: 20px;
-    border-top: 1px solid #e1e5e9;
+    border-top: 1px solid #ff69b4;
 }
 
 .confidence-bar {
@@ -346,7 +365,7 @@ body {
 
 .confidence-label {
     font-weight: 600;
-    color: #555;
+    color: #ff69b4;
     display: block;
     margin-bottom: 8px;
     font-size: 0.95rem;
@@ -355,16 +374,17 @@ body {
 .confidence-progress {
     width: 100%;
     height: 8px;
-    background: #e1e5e9;
+    background: #333333;
     border-radius: 4px;
     overflow: hidden;
 }
 
 .confidence-fill {
     height: 100%;
-    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(90deg, #ff69b4 0%, #ff1493 100%);
     transition: width 0.5s ease;
     border-radius: 4px;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.5);
 }
 
 .dominant-words {
@@ -373,7 +393,7 @@ body {
 
 .dominant-label {
     font-weight: 600;
-    color: #555;
+    color: #ff69b4;
     display: block;
     margin-bottom: 10px;
     font-size: 0.95rem;
@@ -394,15 +414,17 @@ body {
 }
 
 .word-tag.positive {
-    background: #6bcf7f;
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    box-shadow: 0 2px 8px rgba(255, 105, 180, 0.3);
 }
 
 .word-tag.negative {
-    background: #ff6b6b;
+    background: linear-gradient(135deg, #8b0000 0%, #dc143c 100%);
+    box-shadow: 0 2px 8px rgba(220, 20, 60, 0.3);
 }
 
 .history-confidence {
-    color: #667eea;
+    color: #ff69b4;
     font-weight: 500;
 }
 
